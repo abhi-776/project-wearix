@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "They call him OG T-Shirt",
+    "description": "Exclusive Pawan Kalyan merch",
+    "price": 499,
+    "actualPrice": 799,
+    "image": "/images/pk/ojas.gif"
+  },
+  {
+    "id": 2,
+    "title": "PK Hoodie",
+    "description": "Keep warm in style",
+    "price": 899,
+    "actualPrice": 1299,
+    "image": "/images/pk/pk2.gif"
+  },
+  {
+    "id": 3,
+    "title": "PK Cap",
+    "description": "OG Merch Headwear",
+    "price": 299,
+    "actualPrice": 499,
+    "image": "/images/pk/pk1.gif"
+  }
+]

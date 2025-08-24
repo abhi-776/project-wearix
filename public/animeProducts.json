@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Goku Hoodie",
+    "description": "Super Saiyan style",
+    "price": 799,
+    "actualPrice": 1299,
+    "image": "/images/anime/goku2.jpg",
+    "route": "/anime"
+  },
+  {
+    "id": 2,
+    "title": "Goku T-Shirt",
+    "description": "Power up with this tee",
+    "price": 499,
+    "actualPrice": 799,
+    "image": "/images/anime/goku1.mp4",
+    "route": "/anime"
+  },
+  {
+    "id": 3,
+    "title": "Vegeta Cap",
+    "description": "Prince of Saiyans merch",
+    "price": 299,
+    "actualPrice": 499,
+    "image": "/images/anime/goku3.mp4",
+    "route": "/anime"
+  },
+  {
+    "id": 4,
+    "title": "Goku T-Shirt",
+    "description": "Power up with this tee",
+    "price": 499,
+    "actualPrice": 799,
+    "image": "/images/anime/goku1.mp4",
+    "route": "/anime"
+  },
+  {
+    "id": 5,
+    "title": "Vegeta Cap",
+    "description": "Prince of Saiyans merch",
+    "price": 299,
+    "actualPrice": 499,
+    "image": "/images/anime/goku3.mp4",
+    "route": "/anime"
+  }
+]

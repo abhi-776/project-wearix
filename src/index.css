@@ -1,0 +1,252 @@
+
+@font-face {
+  font-family: Harukaze;
+  src: url('./styles/Fonts/Harukaze/Harukaze.ttf');
+}
+
+@font-face {
+  font-family: 'Infusive';
+  src: url('./styles/Fonts/infusive/Infusive.ttf') ;
+  
+}
+
+@font-face {
+  font-family: 'Max';
+  src: url('./styles/Fonts/Voltage.ttf') ;
+  
+}
+
+@font-face {
+  font-family: 'Long';
+  src: url('./styles/Fonts/Long_Shot.ttf') format('truetype');
+  
+}
+
+@font-face {
+  font-family: 'Batic';
+  src: url('./styles/Fonts/BaticaSans-Regular.otf') format('opentype');
+  
+}
+@font-face {
+  font-family: taskor;
+  src: url('./styles/Fonts/taskor/TaskorDemoRegular-9M55L.ttf') ;
+  
+}
+@font-face{
+  font-family: rup;
+  src: url('./styles/Fonts/RUPARLO/rupalro.ttf') ;
+  
+}
+/* For Tailwind v4, use @theme directive */
+@theme {
+  --font-harukaze: 'Harukaze', sans-serif;
+  --font-infusive: 'Infusive', sans-serif;
+  --font-max: 'Max', sans-serif;
+  --font-long: 'Long', sans-serif;
+  --font-batic: 'Batic', sans-serif;
+    --font-taskor: 'Taskor', sans-serif;
+    --font-rup: 'Rup', sans-serif;
+}
+/* Wearix Logo Animation */
+.animated-wearix-logo {
+  position: relative;
+  display: inline-block;
+  animation: logoFadeIn 2s ease-out forwards, logoGlow 4s ease-in-out infinite 2s;
+  opacity: 0;
+  
+}
+
+/* Main fade-in animation */
+@keyframes logoFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Continuous glow effect */
+@keyframes logoGlow {
+  0%, 100% {
+    text-shadow: 
+      0 0 5px rgba(255, 255, 255, 0.2),
+      0 0 10px rgba(255, 255, 255, 0.1);
+  }
+  50% {
+    text-shadow: 
+      0 0 10px rgba(255, 255, 255, 0.4),
+      0 0 20px rgba(255, 255, 255, 0.3),
+      0 0 30px rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Hover effects */
+.animated-wearix-logo:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  text-shadow: 
+    0 0 15px rgba(255, 255, 255, 0.5),
+    0 0 25px rgba(255, 255, 255, 0.3),
+    0 0 35px rgba(255, 255, 255, 0.2);
+}
+
+/* Optional: Add a subtle underline animation */
+.animated-wearix-logo::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  transform: translateX(-50%);
+  animation: underlineGrow 3s ease-in-out infinite 3s;
+}
+
+@keyframes underlineGrow {
+  0%, 100% {
+    width: 0;
+    opacity: 0;
+  }
+  50% {
+    width: 100%;
+    opacity: 1;
+  }
+}
+
+/* Responsive scaling */
+@media (max-width: 768px) {
+  .animated-wearix-logo {
+    font-size: 3rem; /* Smaller on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .animated-wearix-logo {
+    font-size: 2.5rem; /* Even smaller on small phones */
+  }
+}
+/* Custom animations for footer */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+  50% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s infinite;
+}
+
+/* Additional hover effects */
+.group:hover .animate-pulse {
+  animation-duration: 1s;
+}
+/* Ripple Animation */
+@keyframes ripple {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(2);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+.animate-ripple {
+  animation: ripple 0.6s linear;
+}
+
+/* Additional button glow effects */
+.ripple-glow {
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.5);
+}
+
+.ripple-glow:hover {
+  box-shadow: 0 0 30px rgba(147, 51, 234, 0.8);
+}
+/* Galaxy Background */
+.bg-galaxy {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 25%, #2d2d2d 50%, #1a1a1a 75%, #000000 100%);
+  position: relative;
+}
+
+
+/* Additional subtle glow effects */
+.stars-pattern::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(1px 1px at 50px 50px, rgba(147, 197, 253, 0.5), transparent),
+    radial-gradient(1px 1px at 150px 150px, rgba(196, 181, 253, 0.3), transparent),
+    radial-gradient(1px 1px at 250px 100px, rgba(134, 239, 172, 0.2), transparent);
+  background-size: 300px 200px;
+  opacity: 0.4;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .stars-pattern {
+    background-size: 150px 75px;
+  }
+}
+
+/* Line clamp utility */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth scroll behavior */
+.overflow-x-auto {
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+.overflow-x-auto > div > div {
+  scroll-snap-align: start;
+}
+
+@import "tailwindcss";

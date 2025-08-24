@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Pawan Kalyan",
+    "description": "The OG Merch",
+    "route": "/pk",
+    "images": [
+      "/images/pk/ojas.gif",
+      "/images/pk/pk2.gif",
+      "/images/pk/pk1.gif"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Anime",
+    "route": "/anime",
+    "images": [
+      "/images/anime/goku1.mp4",
+      "/images/anime/goku3.mp4",
+      "/images/anime/goku4.mp4"
+    ]
+  }
+]
